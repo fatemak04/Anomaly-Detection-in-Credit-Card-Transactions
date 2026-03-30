@@ -1,3 +1,7 @@
+## Anomaly Detection in Credit Card Transactions Using Supervised Machine Learning Models
+
+A supervised machine learning model that provides interpretable insights into which features are most indicative of fraud and evaluate the most efficient model for fraud detection.
+
 This file will walk you through how to use and run the code:
 
 1. Open the Jupyter Notebook or VScode. 
